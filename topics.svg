@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="220" viewBox="0 0 800 220">
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #c9d1d9; }
+    .xl { font-size: 26px; font-weight: 700; fill: #58a6ff; }
+    .lg { font-size: 20px; font-weight: 600; fill: #79c0ff; }
+    .md { font-size: 16px; font-weight: 500; fill: #8b949e; }
+    .sm { font-size: 13px; font-weight: 400; fill: #6e7681; }
+  </style>
+  <rect width="800" height="220" rx="6" fill="#0d1117"/>
+  <!-- Row 1 -->
+  <text x="30" y="40" class="xl">TypeScript</text>
+  <text x="195" y="40" class="lg">React Native</text>
+  <text x="365" y="40" class="xl">AI Agents</text>
+  <text x="510" y="40" class="md">Flutter</text>
+  <text x="610" y="40" class="xl">Node.js</text>
+  <text x="710" y="40" class="sm">Kotlin</text>
+  <!-- Row 2 -->
+  <text x="30" y="80" class="lg">Context Engineering</text>
+  <text x="270" y="80" class="lg">PostgreSQL</text>
+  <text x="400" y="80" class="md">VS Code Extensions</text>
+  <text x="620" y="80" class="md">IoT</text>
+  <text x="700" y="80" class="sm">Docker</text>
+  <!-- Row 3 -->
+  <text x="30" y="120" class="md">Zero Knowledge</text>
+  <text x="200" y="120" class="xl">Full Stack</text>
+  <text x="340" y="120" class="md">Supabase</text>
+  <text x="440" y="120" class="lg">Mobile Development</text>
+  <text x="680" y="120" class="xl">React</text>
+  <!-- Row 4 -->
+  <text x="30" y="160" class="sm">SolidJS</text>
+  <text x="120" y="160" class="md">Browser Extensions</text>
+  <text x="310" y="160" class="md">Astro</text>
+  <text x="400" y="160" class="lg">Prompt Engineering</text>
+  <text x="620" y="160" class="lg">Next.js</text>
+  <text x="720" y="160" class="sm">Express</text>
+  <!-- Row 5 -->
+  <text x="30" y="200" class="md">Cross-Platform</text>
+  <text x="195" y="200" class="lg">REST APIs</text>
+  <text x="330" y="200" class="md">Developer Tools</text>
+  <text x="500" y="200" class="sm">Firebase</text>
+  <text x="595" y="200" class="md">Agile</text>
+  <text x="665" y="200" class="sm">Python</text>
+  <text x="740" y="200" class="md">Git</text>
+</svg>
